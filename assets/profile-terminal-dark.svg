@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="120" viewBox="0 0 640 120" role="img" aria-labelledby="title description">
+<title id="title">@jp-nerdery</title><desc id="description">@jp-nerdery. Full-Stack Engineer, 11+ years. Machine Learning Engineer, 8+ years. Data Scientist, 8+ years. IT Infrastructure, 10+ years. Cloud Architecture, 8+ years. Kaggle Competitions Expert.</desc>
+<defs><clipPath id="window"><rect x="1" y="44" width="638" height="73"/></clipPath></defs>
+<style>
+  .static { display: none; }
+  @media (prefers-reduced-motion: no-preference) {
+    .roles { animation: roles 15s infinite ease-in-out; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .motion { display: none; }
+    .static { display: inline; }
+  }
+  @keyframes roles {
+    0%, 16% { transform: translateY(0); }
+    20%, 36% { transform: translateY(-60px); }
+    40%, 56% { transform: translateY(-120px); }
+    60%, 76% { transform: translateY(-180px); }
+    80%, 96% { transform: translateY(-240px); }
+    100% { transform: translateY(-300px); }
+  }
+</style>
+<rect x=".5" y=".5" width="639" height="119" rx="12" fill="#121820" stroke="#3b4b5e"/>
+<path d="M12 1H628Q639 1 639 12V43H1V12Q1 1 12 1Z" fill="#1d2631"/>
+<path d="M1 43.5H639" stroke="#3b4b5e"/>
+<g font-family="ui-monospace, SFMono-Regular, Consolas, monospace">
+  <circle cx="23" cy="22" r="4" fill="#aebcd0"/><circle cx="37" cy="22" r="4" fill="#aebcd0"/><circle cx="51" cy="22" r="4" fill="#8ce0b1"/>
+  <text x="72" y="28" fill="#f3f7fc" font-size="17" font-weight="600">@jp-nerdery</text>
+  <g>
+    <rect x="428" y="11" width="190" height="22" rx="11" fill="#332448" stroke="#68499a"/>
+    <text x="523" y="26" text-anchor="middle" fill="#ebd7ff" font-size="11.5" font-weight="600">Kaggle Competitions Expert</text>
+  </g>
+  <g class="motion" clip-path="url(#window)" font-size="24" font-weight="600"><g class="roles"><text x="27" y="88" fill="#8ce0b1">›</text><text x="52" y="88" fill="#f3f7fc">Full-Stack Engineer</text><text x="613" y="88" fill="#8ce0b1" text-anchor="end">11+ years</text><text x="27" y="148" fill="#8ce0b1">›</text><text x="52" y="148" fill="#f3f7fc">Machine Learning Engineer</text><text x="613" y="148" fill="#8ce0b1" text-anchor="end">8+ years</text><text x="27" y="208" fill="#8ce0b1">›</text><text x="52" y="208" fill="#f3f7fc">Data Scientist</text><text x="613" y="208" fill="#8ce0b1" text-anchor="end">8+ years</text><text x="27" y="268" fill="#8ce0b1">›</text><text x="52" y="268" fill="#f3f7fc">IT Infrastructure</text><text x="613" y="268" fill="#8ce0b1" text-anchor="end">10+ years</text><text x="27" y="328" fill="#8ce0b1">›</text><text x="52" y="328" fill="#f3f7fc">Cloud Architecture</text><text x="613" y="328" fill="#8ce0b1" text-anchor="end">8+ years</text><text x="27" y="388" fill="#8ce0b1">›</text><text x="52" y="388" fill="#f3f7fc">Full-Stack Engineer</text><text x="613" y="388" fill="#8ce0b1" text-anchor="end">11+ years</text></g></g>
+  <g class="static" fill="#f3f7fc" font-size="15"><text x="27" y="66">Full-Stack 11+</text><text x="27" y="85">ML Engineering 8+</text><text x="27" y="104">Data Science 8+</text><text x="322" y="66">IT Infrastructure 10+</text><text x="322" y="85">Cloud Architecture 8+</text></g>
+</g></svg>

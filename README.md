@@ -2,16 +2,25 @@
 
 # 👋 Full-Stack AI Engineer & Technical Leader
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=3000&pause=1000&color=FF6B6B&center=true&vCenter=true&random=false&width=800&lines=Full-Stack+Engineer+%7C+10%2B+Years;Machine+Learning+Engineer+%7C+7%2B+Years;Data+Scientist+%7C+7%2B+Years;IT+Infrastructure+%7C+9%2B+Years;Cloud+Architecture+%7C+7%2B+Years)](https://git.io/typing-svg)
+<picture>
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="./assets/profile-terminal-dark-still.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/profile-terminal-light-still.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-terminal-dark.svg">
+  <img src="./assets/profile-terminal-light.svg" width="800" alt="@jp-nerdery. Full-Stack Engineer, 11+ years. Machine Learning Engineer, 8+ years. Data Scientist, 8+ years. IT Infrastructure, 10+ years. Cloud Architecture, 8+ years. Kaggle Competitions Expert.">
+</picture>
 
 </div>
 
 ## 🚀 About Me
 
-I'm a passionate **Full-Stack AI Engineer** and **Technical Leader** with 10+ years of experience building cutting-edge solutions across multiple domains. Currently leading AI innovation at a tech venture in Nagoya, specializing in **Computer Vision**, **NLP**, **Cloud Architecture**, and **IoT Systems**.
+I'm a passionate **Full-Stack AI Engineer** and **Technical Leader** with 11+ years of experience building cutting-edge solutions across multiple domains. Currently leading AI innovation at a tech venture in Nagoya, specializing in **Computer Vision**, **NLP**, **Cloud Architecture**, and **IoT Systems**.
+
+I started my career as a new graduate in 2015.
 
 ### 🎯 Current Focus
-- 🧠 **RAG Systems Development** & **LLM Customization**
+- 🧠 **LLM Agent Harness Development**: Tool integration, execution controls, and evaluation
+- 🏢 **LLM-Powered Business Transformation (AX)**: Redesigning workflows around LLMs and human review
+- 🛠️ **LLM Application Development** with Claude Code and locally run LLMs
 - 🏗️ **Infrastructure AI Diagnostics** using Computer Vision
 - 🌐 **Enterprise Cloud Architecture** - Azure & AWS from ground up
 - 📊 **IoT Analytics** & **Sensor Data Processing**
@@ -21,28 +30,34 @@ I'm a passionate **Full-Stack AI Engineer** and **Technical Leader** with 10+ ye
 
 ## 💼 Professional Experience
 
-### 🏢 **10+ Years in AI & Full-Stack Development**
+### 🏢 **11+ Years in AI & Full-Stack Development**
 
-**🤖 Machine Learning Engineer & Data Scientist** (7+ Years)
+**🤖 Machine Learning Engineer & Data Scientist** (8+ Years)
 - Computer Vision systems for infrastructure and quality assessment
 - Natural Language Processing for business automation
 - Deep Learning model development and deployment
 
-**👨‍💼 Engineering Leadership & Digital Transformation** (7+ Years)
+**👨‍💼 Engineering Leadership & Digital Transformation** (8+ Years)
 - **Startup Foundation**: Built tech ventures from ground zero to full operation
 - **SaaS Development**: End-to-end SaaS product development, operations, and go-to-market strategy
 - **Enterprise Architecture**: End-to-end cloud ecosystem design and implementation
 - **Team Development**: Engineering mentorship, talent cultivation, and agile delivery management
 - **Strategic IT Leadership**: Digital workplace transformation and modern productivity platforms
 - **Technical Evangelism**: Bridging business objectives with cutting-edge technology solutions
+- **CTO**: Help set product and engineering priorities from the early stages of a venture, with an eye on customer needs and where to invest next.
+- **Engineering Hiring**: Define hiring needs and evaluate technical candidates against the team's goals
+- **AI Project Management**: Define project scope, coordinate stakeholders, and manage delivery
+- **AI Research Advisory**: Advise on research questions, technical feasibility, and evaluation approaches
+- **Intellectual Property**: Support invention documentation and patent applications for AI systems
+- **Technology Scouting**: Track developments in AI, cloud, and security through research and product releases, and assess their relevance to the business
 
-**💻 Full-Stack Development** (10+ Years)
+**💻 Full-Stack Development** (11+ Years)
 - End-to-end application development across multiple domains
 - Enterprise system integration and modernization
 - Mobile and web application development
 
-**☁️ Cloud & IT Infrastructure** (9+ Years)
-- Cloud architecture design and implementation (Azure 7+ Years, AWS)
+**☁️ Cloud & IT Infrastructure** (10+ Years)
+- Cloud architecture design and implementation (Azure 8+ Years, AWS)
 - On-premises infrastructure and server room design
 - Hybrid cloud solutions and enterprise networking
 
@@ -86,6 +101,7 @@ I'm a passionate **Full-Stack AI Engineer** and **Technical Leader** with 10+ ye
 **🔬 Machine Learning Specializations:**
 - **Computer Vision**: Object Detection (YOLO, R-CNN), Image Segmentation (U-Net, Segformer), Transfer Learning
 - **Natural Language Processing**: BERT, T5, GPT models, RAG systems, Custom LLM fine-tuning via HuggingFace
+- **RAG Systems Development & LLM Customization**: LightRAG, GraphRAG, Agentic RAG, and Decision RAG
 - **Deep Learning**: CNN, RNN, LSTM, Transformer architectures, AutoML
 - **ML Optimization**: LightGBM, XGBoost, CatBoost, Optuna hyperparameter tuning
 - **Advanced Optimization**: Genetic algorithms, BDGS (Block Diagonal Gauss-Seidel), Convex optimization, ADMM (Alternating Direction Method of Multipliers)
@@ -99,7 +115,7 @@ I'm a passionate **Full-Stack AI Engineer** and **Technical Leader** with 10+ ye
 
 ![Azure](https://img.shields.io/badge/Microsoft_Azure-0089D0?style=for-the-badge&logo=microsoft-azure&logoColor=white)
 ![Microsoft 365](https://img.shields.io/badge/Microsoft_365-D83B01?style=for-the-badge&logo=microsoft-office&logoColor=white)
-![Azure AD](https://img.shields.io/badge/Azure_AD-0078D4?style=for-the-badge&logo=microsoft-azure&logoColor=white)
+![Microsoft Entra ID](https://img.shields.io/badge/Microsoft_Entra_ID-0078D4?style=for-the-badge)
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
@@ -111,10 +127,10 @@ I'm a passionate **Full-Stack AI Engineer** and **Technical Leader** with 10+ ye
 
 **🏗️ Enterprise Cloud Architecture:**
 - **Azure End-to-End**: Complete ecosystem design from networking to AI services
-  - **Identity & Security**: Azure AD, M365 integration, Zero Trust architecture
+  - **Identity & Security**: Microsoft Entra ID, Microsoft 365 integration, Zero Trust architecture
   - **Infrastructure**: Virtual networks, VPN gateways, hybrid connectivity
-  - **Platform Services**: ML Studio, Cognitive Services, Functions, App Service, AKS
-  - **Data Platform**: CosmosDB, SQL Database, Analytics, Service Bus
+  - **Platform Services**: Azure Machine Learning studio, Foundry Tools, Azure Functions, Azure App Service, Azure Kubernetes Service (AKS)
+  - **Data Platform**: Azure Cosmos DB, Azure SQL Database, Analytics, Azure Service Bus
 - **AWS**: EC2, S3, Lambda, SageMaker, RDS, EKS, CloudFormation
 - **DevOps Excellence**: CI/CD pipelines, Infrastructure as Code, GitOps workflows
 - **Enterprise Monitoring**: Application Insights, CloudWatch, Prometheus, Grafana
@@ -131,7 +147,7 @@ I'm a passionate **Full-Stack AI Engineer** and **Technical Leader** with 10+ ye
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoft-sql-server&logoColor=white)
-![CosmosDB](https://img.shields.io/badge/CosmosDB-0078D4?style=for-the-badge&logo=microsoft-azure&logoColor=white)
+![Azure Cosmos DB](https://img.shields.io/badge/Azure_Cosmos_DB-0078D4?style=for-the-badge&logo=microsoft-azure&logoColor=white)
 ![Neo4j](https://img.shields.io/badge/Neo4j-008CC1?style=for-the-badge&logo=neo4j&logoColor=white)
 ![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
 
@@ -158,8 +174,10 @@ I'm a passionate **Full-Stack AI Engineer** and **Technical Leader** with 10+ ye
 **🔒 Security & Network Expertise:**
 - **Firewall & Network Security**: FortiGate configuration, VPN implementation, DNS & Proxy architecture
 - **Network Monitoring**: Zabbix (SNMP-based monitoring from scratch), Network traffic analysis
-- **Identity & Access Management**: Entra ID (Azure AD) from zero to production, OAuth, SAML, WS-Federation
+- **Identity & Access Management**: Microsoft Entra ID from initial setup to production, OAuth, SAML, WS-Federation
+- **Endpoint Security & Device Management**: Set up Microsoft Defender for endpoint protection and Microsoft Intune for device enrollment, configuration, and compliance policies
 - **Web Application Security**: Azure WAF, Azure Front Door, Common vulnerability assessment (SQL Injection, CSRF, XSS)
+- **Vulnerability Response**: Assess impact, prioritize fixes, and verify remediation
 - **Security Analysis**: Internal data auditing, Anomaly detection, Incident response, Wireshark packet analysis
 - **Encryption & Protocols**: TLS/SSL, IPsec, Secure communication design
 - **Attack Mitigation**: DDoS defense strategies, Security incident handling
@@ -201,6 +219,16 @@ I'm a passionate **Full-Stack AI Engineer** and **Technical Leader** with 10+ ye
 - 🧠 **G-Test (JDLA Deep Learning for General)** (2022)
 - 📊 **QC Level 2 Certification** (2013)
 - 🎯 **Active Kaggle Competitor**
+- 🏅 **[Kaggle Competitions Expert · @ytochii](https://www.kaggle.com/ytochii)** · 1 silver and 1 bronze competition medal
+
+<details>
+<summary>Kaggle competition record</summary>
+
+- Best global competition rank: **3,476th**
+- Competitions entered: **9** (as of December 2026)
+- Kaggle member since **2018**
+
+</details>
 
 ### 📝 Publications & Research
 
@@ -236,6 +264,8 @@ class MyVision:
     def fun_fact(self):
         return "Yes, I use computer vision to monitor lettuce growth. No, I'm not okay."
 ```
+
+🏕️ Outside of tech, I love going on group camping trips with family friends.
 
 ### 🌿 Side Projects (Yes, I'm That Person)
 - 🥬 **Smart Hydroponic Farm**: Indoor LED farm with electrical conductivity sensors, water level monitoring, and camera-based growth analysis
